@@ -1,0 +1,10 @@
+{
+  "enabled_agents": [
+    "policy_agent",
+    "risk_agent",
+    "executor_agent"
+  ],
+  "tool_allow_list": [
+    "create_ticket"
+  ]
+}
